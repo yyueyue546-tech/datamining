@@ -1,0 +1,139 @@
+{
+  "model": "graphsage",
+  "method": "original_degree + both + graph_scale + logits",
+  "condition": "40% undirected edge deletion",
+  "device": "cuda",
+  "seeds": [
+    2,
+    3,
+    4
+  ],
+  "baseline": 62.53377165896896,
+  "adapted": 62.70449685036561,
+  "delta_pp": 0.1707251913966449,
+  "delta_pp_std": 0.08120357299802969,
+  "positive_seeds": 3,
+  "negative_seeds": 0,
+  "rows": [
+    {
+      "seed": 2,
+      "environment": "ES",
+      "edge_drop": 0.4,
+      "baseline": 0.6720416040503793,
+      "adapted": 0.6737716026191498,
+      "delta_pp": 0.1729998568770541
+    },
+    {
+      "seed": 2,
+      "environment": "FR",
+      "edge_drop": 0.4,
+      "baseline": 0.641996054855343,
+      "adapted": 0.6428320688767357,
+      "delta_pp": 0.08360140213927725
+    },
+    {
+      "seed": 2,
+      "environment": "PTBR",
+      "edge_drop": 0.4,
+      "baseline": 0.6614883584811426,
+      "adapted": 0.6625271643502142,
+      "delta_pp": 0.10388058690715685
+    },
+    {
+      "seed": 2,
+      "environment": "RU",
+      "edge_drop": 0.4,
+      "baseline": 0.5664580903534041,
+      "adapted": 0.5669600224829621,
+      "delta_pp": 0.05019321295579582
+    },
+    {
+      "seed": 2,
+      "environment": "TW",
+      "edge_drop": 0.4,
+      "baseline": 0.5952037231905827,
+      "adapted": 0.5964254837920917,
+      "delta_pp": 0.12217606015090254
+    },
+    {
+      "seed": 3,
+      "environment": "ES",
+      "edge_drop": 0.4,
+      "baseline": 0.6752056274151996,
+      "adapted": 0.6770093119364534,
+      "delta_pp": 0.180368452125379
+    },
+    {
+      "seed": 3,
+      "environment": "FR",
+      "edge_drop": 0.4,
+      "baseline": 0.6373340118955428,
+      "adapted": 0.6378472914448066,
+      "delta_pp": 0.05132795492637232
+    },
+    {
+      "seed": 3,
+      "environment": "PTBR",
+      "edge_drop": 0.4,
+      "baseline": 0.6533224252670481,
+      "adapted": 0.6581730077360199,
+      "delta_pp": 0.48505824689718535
+    },
+    {
+      "seed": 3,
+      "environment": "RU",
+      "edge_drop": 0.4,
+      "baseline": 0.564612379681023,
+      "adapted": 0.565202416918429,
+      "delta_pp": 0.0590037237406027
+    },
+    {
+      "seed": 3,
+      "environment": "TW",
+      "edge_drop": 0.4,
+      "baseline": 0.5912368900202599,
+      "adapted": 0.5965804893810256,
+      "delta_pp": 0.5343599360765672
+    },
+    {
+      "seed": 4,
+      "environment": "ES",
+      "edge_drop": 0.4,
+      "baseline": 0.6715311694933448,
+      "adapted": 0.6735698887219121,
+      "delta_pp": 0.2038719228567354
+    },
+    {
+      "seed": 4,
+      "environment": "FR",
+      "edge_drop": 0.4,
+      "baseline": 0.6307613588208244,
+      "adapted": 0.631950612559345,
+      "delta_pp": 0.11892537385206348
+    },
+    {
+      "seed": 4,
+      "environment": "PTBR",
+      "edge_drop": 0.4,
+      "baseline": 0.6640206745345025,
+      "adapted": 0.6648720358055461,
+      "delta_pp": 0.08513612710435714
+    },
+    {
+      "seed": 4,
+      "environment": "RU",
+      "edge_drop": 0.4,
+      "baseline": 0.5654997540926018,
+      "adapted": 0.5652799831377784,
+      "delta_pp": -0.021977095482339504
+    },
+    {
+      "seed": 4,
+      "environment": "TW",
+      "edge_drop": 0.4,
+      "baseline": 0.5893536266941455,
+      "adapted": 0.5926731477923711,
+      "delta_pp": 0.3319521098225642
+    }
+  ]
+}

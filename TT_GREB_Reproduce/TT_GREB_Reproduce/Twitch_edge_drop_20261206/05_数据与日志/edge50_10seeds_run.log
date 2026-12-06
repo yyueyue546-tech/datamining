@@ -1,0 +1,76 @@
+seed=2  ES    baseline=0.669961 adapted=0.672465 delta=+0.250476 pp
+seed=2  FR    baseline=0.638372 adapted=0.641038 delta=+0.266528 pp
+seed=2  PTBR  baseline=0.653074 adapted=0.656208 delta=+0.313395 pp
+seed=2  RU    baseline=0.564426 adapted=0.565849 delta=+0.142289 pp
+seed=2  TW    baseline=0.593307 adapted=0.595986 delta=+0.267985 pp
+seed=3  ES    baseline=0.674296 adapted=0.675275 delta=+0.097927 pp
+seed=3  FR    baseline=0.636788 adapted=0.637314 delta=+0.052685 pp
+seed=3  PTBR  baseline=0.648288 adapted=0.652571 delta=+0.428281 pp
+seed=3  RU    baseline=0.559888 adapted=0.560371 delta=+0.048310 pp
+seed=3  TW    baseline=0.588449 adapted=0.594640 delta=+0.619176 pp
+seed=4  ES    baseline=0.672531 adapted=0.674130 delta=+0.159884 pp
+seed=4  FR    baseline=0.627631 adapted=0.631425 delta=+0.379397 pp
+seed=4  PTBR  baseline=0.660855 adapted=0.661925 delta=+0.107025 pp
+seed=4  RU    baseline=0.564940 adapted=0.566093 delta=+0.115253 pp
+seed=4  TW    baseline=0.587290 adapted=0.591337 delta=+0.404679 pp
+seed=5  ES    baseline=0.667527 adapted=0.670949 delta=+0.342209 pp
+seed=5  FR    baseline=0.630862 adapted=0.633327 delta=+0.246481 pp
+seed=5  PTBR  baseline=0.650413 adapted=0.654243 delta=+0.382992 pp
+seed=5  RU    baseline=0.565615 adapted=0.565299 delta=-0.031546 pp
+seed=5  TW    baseline=0.595386 adapted=0.598036 delta=+0.265010 pp
+seed=6  ES    baseline=0.670892 adapted=0.673510 delta=+0.261758 pp
+seed=6  FR    baseline=0.638243 adapted=0.640178 delta=+0.193551 pp
+seed=6  PTBR  baseline=0.644130 adapted=0.649333 delta=+0.520310 pp
+seed=6  RU    baseline=0.565678 adapted=0.565267 delta=-0.041074 pp
+seed=6  TW    baseline=0.600193 adapted=0.601634 delta=+0.144144 pp
+seed=7  ES    baseline=0.664009 adapted=0.666252 delta=+0.224278 pp
+seed=7  FR    baseline=0.637713 adapted=0.638314 delta=+0.060109 pp
+seed=7  PTBR  baseline=0.656163 adapted=0.657165 delta=+0.100253 pp
+seed=7  RU    baseline=0.555068 adapted=0.557162 delta=+0.209429 pp
+seed=7  TW    baseline=0.593038 adapted=0.596553 delta=+0.351519 pp
+seed=8  ES    baseline=0.666068 adapted=0.668034 delta=+0.196593 pp
+seed=8  FR    baseline=0.627598 adapted=0.629880 delta=+0.228283 pp
+seed=8  PTBR  baseline=0.646951 adapted=0.648142 delta=+0.119178 pp
+seed=8  RU    baseline=0.566732 adapted=0.568121 delta=+0.138903 pp
+seed=8  TW    baseline=0.588843 adapted=0.589846 delta=+0.100262 pp
+seed=9  ES    baseline=0.661886 adapted=0.664901 delta=+0.301464 pp
+seed=9  FR    baseline=0.635260 adapted=0.636991 delta=+0.173068 pp
+seed=9  PTBR  baseline=0.650985 adapted=0.653985 delta=+0.299911 pp
+seed=9  RU    baseline=0.567254 adapted=0.567564 delta=+0.030928 pp
+seed=9  TW    baseline=0.602971 adapted=0.604571 delta=+0.160027 pp
+seed=10 ES    baseline=0.675958 adapted=0.678037 delta=+0.207853 pp
+seed=10 FR    baseline=0.632539 adapted=0.632717 delta=+0.017717 pp
+seed=10 PTBR  baseline=0.661199 adapted=0.662626 delta=+0.142760 pp
+seed=10 RU    baseline=0.560553 adapted=0.560902 delta=+0.034877 pp
+seed=10 TW    baseline=0.590744 adapted=0.594496 delta=+0.375179 pp
+seed=11 ES    baseline=0.662742 adapted=0.663617 delta=+0.087450 pp
+seed=11 FR    baseline=0.630035 adapted=0.630274 delta=+0.023883 pp
+seed=11 PTBR  baseline=0.646273 adapted=0.647974 delta=+0.170091 pp
+seed=11 RU    baseline=0.561024 adapted=0.561242 delta=+0.021893 pp
+seed=11 TW    baseline=0.595561 adapted=0.596327 delta=+0.076630 pp
+{
+  "model": "graphsage",
+  "method": "original_degree + both + graph_scale + logits",
+  "condition": "50% undirected edge deletion",
+  "checkpoints": "results/twitch/graphsage/twitch_paper_v10_20261201/training/seed_*/checkpoint.pt",
+  "device": "cuda",
+  "seeds": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "baseline": 62.21239708509193,
+  "adapted": 62.408190397126205,
+  "delta_pp": 0.1957933120342803,
+  "delta_pp_std": 0.05476599476212727,
+  "positive_seeds": 10,
+  "negative_seeds": 0
+}
+per_seed: [(2, 0.2481), (3, 0.2493), (4, 0.2332), (5, 0.241), (6, 0.2157), (7, 0.1891), (8, 0.1566), (9, 0.1931), (10, 0.1557), (11, 0.076)]

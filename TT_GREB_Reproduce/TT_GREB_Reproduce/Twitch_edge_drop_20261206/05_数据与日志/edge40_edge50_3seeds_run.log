@@ -1,0 +1,124 @@
+seed=2 ES baseline=0.672042 adapted=0.673772 delta=+0.173000 pp
+seed=2 FR baseline=0.641996 adapted=0.642832 delta=+0.083601 pp
+seed=2 PTBR baseline=0.661488 adapted=0.662527 delta=+0.103881 pp
+seed=2 RU baseline=0.566458 adapted=0.566960 delta=+0.050193 pp
+seed=2 TW baseline=0.595204 adapted=0.596425 delta=+0.122176 pp
+seed=3 ES baseline=0.675206 adapted=0.677009 delta=+0.180368 pp
+seed=3 FR baseline=0.637334 adapted=0.637847 delta=+0.051333 pp
+seed=3 PTBR baseline=0.653322 adapted=0.658173 delta=+0.485058 pp
+seed=3 RU baseline=0.564612 adapted=0.565202 delta=+0.059004 pp
+seed=3 TW baseline=0.591237 adapted=0.596580 delta=+0.534360 pp
+seed=4 ES baseline=0.671531 adapted=0.673570 delta=+0.203872 pp
+seed=4 FR baseline=0.630761 adapted=0.631951 delta=+0.118920 pp
+seed=4 PTBR baseline=0.664021 adapted=0.664872 delta=+0.085136 pp
+seed=4 RU baseline=0.565500 adapted=0.565280 delta=-0.021977 pp
+seed=4 TW baseline=0.589354 adapted=0.592673 delta=+0.331952 pp
+python.exe : Traceback (most recent call last):
+所在位置 行:9 字符: 3
++   & $py -u -X utf8 code\run_twitch_edge40_gpu.py --device cuda --seed ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "D:\ttgreb\code\run_twitch_edge40_gpu.py", line 140, in <module>
+    main()
+  File "D:\ttgreb\code\run_twitch_edge40_gpu.py", line 127, in main
+    out.mkdir(parents=True, exist_ok=True)
+  File "C:\ProgramData\Miniconda3\lib\pathlib.py", line 1312, in mkdir
+    self._accessor.mkdir(self, mode)
+PermissionError: [WinError 5] 拒绝访问。: 'D:\\ttgreb\\results\\twitch\\sage_edge40_gpu'
+seed=2 ES baseline=0.672091 adapted=0.673851 delta=+0.175974 pp
+seed=2 FR baseline=0.638004 adapted=0.639869 delta=+0.186458 pp
+seed=2 PTBR baseline=0.655170 adapted=0.657631 delta=+0.246036 pp
+seed=2 RU baseline=0.563410 adapted=0.564407 delta=+0.099768 pp
+seed=2 TW baseline=0.590715 adapted=0.592453 delta=+0.173835 pp
+seed=3 ES baseline=0.675661 adapted=0.677264 delta=+0.160264 pp
+seed=3 FR baseline=0.637440 adapted=0.638108 delta=+0.066821 pp
+seed=3 PTBR baseline=0.652146 adapted=0.657331 delta=+0.518435 pp
+seed=3 RU baseline=0.559055 adapted=0.560530 delta=+0.147418 pp
+seed=3 TW baseline=0.587513 adapted=0.593371 delta=+0.585828 pp
+seed=4 ES baseline=0.671393 adapted=0.673381 delta=+0.198851 pp
+seed=4 FR baseline=0.626238 adapted=0.628761 delta=+0.252387 pp
+seed=4 PTBR baseline=0.660803 adapted=0.662448 delta=+0.164528 pp
+seed=4 RU baseline=0.563448 adapted=0.563481 delta=+0.003260 pp
+seed=4 TW baseline=0.586342 adapted=0.590361 delta=+0.401896 pp
+python.exe : Traceback (most recent call last):
+所在位置 行:12 字符: 3
++   & $py -u -X utf8 code\run_twitch_edge40_gpu.py --device cuda --seed ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "D:\ttgreb\code\run_twitch_edge40_gpu.py", line 140, in <module>
+    main()
+  File "D:\ttgreb\code\run_twitch_edge40_gpu.py", line 127, in main
+    out.mkdir(parents=True, exist_ok=True)
+  File "C:\ProgramData\Miniconda3\lib\pathlib.py", line 1312, in mkdir
+    self._accessor.mkdir(self, mode)
+PermissionError: [WinError 5] 拒绝访问。: 'D:\\ttgreb\\results\\twitch\\sage_edge50_gpu'
+seed=2 ES baseline=0.672042 adapted=0.673772 delta=+0.173000 pp
+seed=2 FR baseline=0.641996 adapted=0.642832 delta=+0.083601 pp
+seed=2 PTBR baseline=0.661488 adapted=0.662527 delta=+0.103881 pp
+seed=2 RU baseline=0.566458 adapted=0.566960 delta=+0.050193 pp
+seed=2 TW baseline=0.595204 adapted=0.596425 delta=+0.122176 pp
+seed=3 ES baseline=0.675206 adapted=0.677009 delta=+0.180368 pp
+seed=3 FR baseline=0.637334 adapted=0.637847 delta=+0.051328 pp
+seed=3 PTBR baseline=0.653322 adapted=0.658173 delta=+0.485058 pp
+seed=3 RU baseline=0.564612 adapted=0.565202 delta=+0.059004 pp
+seed=3 TW baseline=0.591237 adapted=0.596580 delta=+0.534360 pp
+seed=4 ES baseline=0.671531 adapted=0.673570 delta=+0.203872 pp
+seed=4 FR baseline=0.630761 adapted=0.631951 delta=+0.118925 pp
+seed=4 PTBR baseline=0.664021 adapted=0.664872 delta=+0.085136 pp
+seed=4 RU baseline=0.565500 adapted=0.565280 delta=-0.021977 pp
+seed=4 TW baseline=0.589354 adapted=0.592673 delta=+0.331952 pp
+python.exe : Traceback (most recent call last):
+所在位置 行:8 字符: 3
++   & $py -u -X utf8 code\run_twitch_edge40_gpu.py --device cuda --seed ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "D:\ttgreb\code\run_twitch_edge40_gpu.py", line 140, in <module>
+    main()
+  File "D:\ttgreb\code\run_twitch_edge40_gpu.py", line 128, in main
+    (out / "summary.json").write_text(
+  File "C:\ProgramData\Miniconda3\lib\pathlib.py", line 1274, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors) as f:
+  File "C:\ProgramData\Miniconda3\lib\pathlib.py", line 1241, in open
+    return io.open(self, mode, buffering, encoding, errors, newline,
+  File "C:\ProgramData\Miniconda3\lib\pathlib.py", line 1109, in _opener
+    return self._accessor.open(self, flags, mode)
+PermissionError: [Errno 13] Permission denied: 'D:\\ttgreb\\results\\twitch\\sage_edge40_gpu\\summary.json'
+seed=2 ES baseline=0.672091 adapted=0.673851 delta=+0.175974 pp
+seed=2 FR baseline=0.638004 adapted=0.639869 delta=+0.186453 pp
+seed=2 PTBR baseline=0.655170 adapted=0.657631 delta=+0.246036 pp
+seed=2 RU baseline=0.563410 adapted=0.564407 delta=+0.099768 pp
+seed=2 TW baseline=0.590715 adapted=0.592453 delta=+0.173835 pp
+seed=3 ES baseline=0.675661 adapted=0.677264 delta=+0.160264 pp
+seed=3 FR baseline=0.637440 adapted=0.638108 delta=+0.066816 pp
+seed=3 PTBR baseline=0.652146 adapted=0.657331 delta=+0.518435 pp
+seed=3 RU baseline=0.559055 adapted=0.560530 delta=+0.147418 pp
+seed=3 TW baseline=0.587513 adapted=0.593371 delta=+0.585828 pp
+seed=4 ES baseline=0.671393 adapted=0.673381 delta=+0.198851 pp
+seed=4 FR baseline=0.626238 adapted=0.628761 delta=+0.252392 pp
+seed=4 PTBR baseline=0.660803 adapted=0.662448 delta=+0.164528 pp
+seed=4 RU baseline=0.563448 adapted=0.563481 delta=+0.003260 pp
+seed=4 TW baseline=0.586342 adapted=0.590361 delta=+0.401896 pp
+python.exe : Traceback (most recent call last):
+所在位置 行:10 字符: 3
++   & $py -u -X utf8 code\run_twitch_edge40_gpu.py --device cuda --seed ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "D:\ttgreb\code\run_twitch_edge40_gpu.py", line 140, in <module>
+    main()
+  File "D:\ttgreb\code\run_twitch_edge40_gpu.py", line 128, in main
+    (out / "summary.json").write_text(
+  File "C:\ProgramData\Miniconda3\lib\pathlib.py", line 1274, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors) as f:
+  File "C:\ProgramData\Miniconda3\lib\pathlib.py", line 1241, in open
+    return io.open(self, mode, buffering, encoding, errors, newline,
+  File "C:\ProgramData\Miniconda3\lib\pathlib.py", line 1109, in _opener
+    return self._accessor.open(self, flags, mode)
+PermissionError: [Errno 13] Permission denied: 'D:\\ttgreb\\results\\twitch\\sage_edge50_gpu\\summary.json'
